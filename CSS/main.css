@@ -8,6 +8,7 @@
 
 body{
     font-family: "Roboto", sans-serif;
+    height: 5000px;
 }
 /* End Global Rules */
 
@@ -15,12 +16,13 @@ body{
 /* start header */
 
 .header {
-    background: url('../images/Bonny.png');
+    background: url('../images/Bonny.png') no-repeat center center;
     -webkit-background-size: cover ;
     -moz-background-size: cover ;
     background-size: cover ;
     min-height: 500px;
     position: relative;
+    width: 100%;
 }
 
 .header .overlay {
@@ -105,13 +107,193 @@ body{
 
 /* Start Our Works */
 
-.our-works .image{
-    width: 50%;
+@media (min-width: 768px) {
+    .our-works .image{
+        width: 50%;
+}
+    
+}
+@media (min-width: 992px) {
+    .our-works .image{
+    width: 33.33333333333333%;
+}
+    
+}
+@media (min-width: 1200px) {
+    .our-works .image{
+    width: 25%;
+}
     
 }
 
 
+
 /* End Our Works */
+
+/* Start Our Pricing Table */
+
+.pricing-table{
+    background-color: #444;
+    color: #FFF;
+    padding: 50px 0;    
+}
+.pricing-table .container{
+    display: flex;    
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 30px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-10px); /* حركة طلوع خفيفة عند الماوس */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.card ul li {
+    word-break: break-word;
+    line-height: 1.6;
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    color: #666;
+}
+
+.card button {
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* تمييز باقة الـ Premium */
+.premium {
+    border: 2px solid #b19470; /* لون ذهبي خفيف */
+    transform: scale(1.05); /* تكبير بسيط */
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #b19470;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.pricing-table .h1{
+    margin: 0 0 20px;
+    font-size: 50px;
+}
+
+.pricing-table .pricing-plan{
+    /* width: 33.33333333333333%; */
+    border: 3px solid #FFF;
+    border-radius: 20px;
+    padding: 20px 0;
+    position: relative;
+}
+
+.pricing-table .pricing-plan .h3{
+    margin: 0 0 10px;
+    font-size: 26px;
+}
+
+.pricing-table .pricing-plan .pricing{
+    display: inline-block;
+    margin: 0 0 10px;
+    font-size: 22px;
+    color: #daa3a3;
+}
+
+.pricing-table .pricing-plan ul{
+    line-height: 2;
+    font-size: 18px;
+}
+
+@media (min-width: 992px) {
+    .pricing-table .pricing-plan:not(.ultimate){
+        margin-right: 1%;         
+    }
+    .pricing-table .pricing-plan{
+        width: 32.66666666666667;
+}
+}
+    
+
+
+/* End Our Pricing Table */
+
+
+/* Start What They Say */
+
+.they-say{
+    padding: 50px 0;
+}
+
+.they-say .container{
+    justify-content: center;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+    margin: 0 auto;
+}
+.they-say .h1{
+    font-size: 50px;
+    margin: 0 0 20px;
+    color: #555;
+}
+
+.they-say .person-say{
+    background-color: #EEE;
+    padding: 20px;
+    margin: 0 0 20px;
+    border: 1px solid #DDD;
+}
+
+.they-say .person-say:first-of-type{
+    width: 50%;
+    margin-left: 25%;
+    margin-right: 25%;
+}
+.they-say .person-say:not(:first-of-type){
+    width: 48%;
+    margin: 2px;
+}
+/* End What They Say */
 
 
 
@@ -121,6 +303,9 @@ body{
         margin: 0 auto 20px;
         font-size: 22px;    
     }
+    /* .header {
+        min-height: 300px;
+    } */
     
 }
 
@@ -158,6 +343,12 @@ body{
     .Features .feat:not(first-of-type){
         width: 50%;
 }
+.pricing-table .pricing-plan {
+    float: left;
+    width: 30%;
+    margin-right: 1%;
+    width: 32.66666666666667
+}
 }
 
 
@@ -165,6 +356,11 @@ body{
     
 }
 @media (min-width: 768px) {
+    /* .pricing-table .pricing-plan{
+        width: 100%;
+        margin-bottom: 20px;
+
+    } */
     .container {
         width: 780px;
     }
@@ -172,6 +368,18 @@ body{
 }
 
 @media (min-width: 992px) {
+    /* .pricing-table .pricing-plan:not(.ultimate){
+        margin: 1%;
+    }
+    .pricing-table .pricing-plan{
+        width: 32.66666666666667;
+    }
+    .pricing-table .pricing-plan.plus{
+        left: 33.66666%;
+    }
+    .pricing-table .pricing-plan.premium{
+        right: 33.66666%;
+    } */
     .container {
         width: 970px;
     }
@@ -226,6 +434,16 @@ body{
 
 .responsive-paragraph{
     line-height: 1.8;
+}
+
+.responsive-image{
+    width:100%;
+}
+
+.classic-list{
+    margin: 0;
+    padding: 0;
+    list-style: none;
 }
 
 /* End my framework */
