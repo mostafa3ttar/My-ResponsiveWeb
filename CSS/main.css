@@ -273,7 +273,7 @@ body{
 }
 .they-say .h1{
     font-size: 50px;
-    margin: 0 0 20px;
+    margin: 0 0 40px;
     color: #555;
 }
 
@@ -282,17 +282,47 @@ body{
     padding: 20px;
     margin: 0 0 20px;
     border: 1px solid #DDD;
+    border-radius: 10px;
+}
+.they-say .person-say .profile-pic{
+    width: 15%;
 }
 
-.they-say .person-say:first-of-type{
+@media (min-width: 768px) {
+    .they-say .person-say:first-of-type{
+    width: 100%;
+}
+    .they-say .person-say:not(:first-of-type){
+    width: 50%;
+}
+    .they-say .person-say:last-of-type{
+        margin-left: 2%;
+    }
+    .they-say .person-sa:nth-of-type(2){
+    margin-left: 10%;
+    }
+}
+@media (min-width: 992px) {
+    .they-say .person-say:first-of-type{
     width: 50%;
     margin-left: 25%;
     margin-right: 25%;
 }
-.they-say .person-say:not(:first-of-type){
+    .they-say .person-say:not(:first-of-type){
     width: 48%;
     margin: 2px;
+    margin-left: 1%;
+    margin-right: 1%;
 }
+}
+.they-say .person-say .h3{
+    margin: 0 0 10px;
+}
+.they-say .person-say p{
+    margin: 0;
+    line-height: 2;
+}
+
 /* End What They Say */
 
 
