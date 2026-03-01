@@ -284,10 +284,40 @@ body{
     border: 1px solid #DDD;
     border-radius: 10px;
 }
-.they-say .person-say .profile-pic{
-    width: 15%;
+/* .they-say .person-say img{
+    width: 100%;
+}  حطيت ال .responsive image بدالها*/
+.they-say .person-say .avatar{
+    width: 100px;
+    overflow: hidden;
+    margin-right: 20px;
 }
 
+.they-say .person-say .h3{
+    margin: 5px 0 10px;
+}
+
+.they-say .person-say p{
+    margin: 0;
+    line-height: 1.7;
+    width: calc(100% - 140px);
+}
+
+@media (min-width: 768px) and (max-width: 991px){
+    .they-say .person-say:not(:first-of-type) .avatar{
+    float: none;
+    margin: auto;
+}
+    .they-say .person-say:not(:first-of-type) h3{
+    float: none;
+    text-align: center;
+}
+    .they-say .person-say:not(:first-of-type) p{
+    float: none;
+    width: 100%;
+}
+    
+}
 @media (min-width: 768px) {
     .they-say .person-say:first-of-type{
     width: 100%;
@@ -315,13 +345,7 @@ body{
     margin-right: 1%;
 }
 }
-.they-say .person-say .h3{
-    margin: 0 0 10px;
-}
-.they-say .person-say p{
-    margin: 0;
-    line-height: 2;
-}
+
 
 /* End What They Say */
 
@@ -475,5 +499,13 @@ body{
     padding: 0;
     list-style: none;
 }
+.img-cirlce{
+    border-radius: 50%;
+}
+.img-thumbnail{
+    padding: 3px;
+    background-color: #FFF;
+    border: 1px solid #CCC;
 
+}
 /* End my framework */
